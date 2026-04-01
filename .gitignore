@@ -1,0 +1,7 @@
+nimcache/
+nimbledeps/
+*.exe
+*.dll
+*.so
+*.dylib
+tests/test_lioness
